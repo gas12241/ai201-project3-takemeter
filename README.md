@@ -3,7 +3,7 @@
 3rd project for CodePath's AI201 course
 
 ## URL to demo for project:
-
+https://www.youtube.com/watch?v=1KVmjU9_dB8
 ---
 
 ## Summary of what I built
@@ -172,6 +172,9 @@ Because of how the colab sheet was made, we only wanted the labels returned back
 | reaction         | 2        | 8        | 5        |
 
 ### Confusion matrix png
+
+<img width="1244" height="976" alt="image" src="https://github.com/user-attachments/assets/045b9ba4-d573-4023-9aa1-537f07748f4e" />
+
 
 ## 3 questions that the model got wrong and their explanation
 
